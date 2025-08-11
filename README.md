@@ -12,7 +12,9 @@ A simple single-page personal portfolio built with HTML and CSS.
 ## How to View
 1. Clone this repository:
    ```bash
-   git clone https://github.com/abbhinayy58/YOUR_USERNAME.github.io
-
-
+   git clone https://github.com/abhinayy58/urban-stands.git
 2.  Open index.html in your browser.
+
+
+## Live Application
+1. https://abhinayy58.github.io/urban-stands/
